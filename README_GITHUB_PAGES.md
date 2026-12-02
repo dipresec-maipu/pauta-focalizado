@@ -1,6 +1,6 @@
 # Pauta focalizada PCSP
 
-ID pauta: `PF_PCSP_20261019_20261115`
+ID pauta: `PF_PCSP_20261102_20261129`
 
 ## Archivos para publicar en GitHub Pages
 
